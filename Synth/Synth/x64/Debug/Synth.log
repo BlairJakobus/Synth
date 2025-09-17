@@ -1,0 +1,4 @@
+﻿  Sine.cpp
+C:\Users\nikla\source\repos\Synth\Synth\Sine.cpp(23,20): warning C4018: "<": Konflikt zwischen "signed" und "unsigned"
+C:\Users\nikla\source\repos\Synth\Synth\Sine.cpp(25,21): warning C4244: "=": Konvertierung von "double" in "int16_t", möglicher Datenverlust
+  Synth.vcxproj -> C:\Users\nikla\source\repos\Synth\x64\Debug\Synth.exe
